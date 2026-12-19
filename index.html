@@ -177,6 +177,11 @@ body.ruhe .leiste{opacity:0; transform:translateY(16px); pointer-events:none}
 :focus-visible{outline:2px solid var(--marine); outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important; animation:none!important}}
 @media (max-width:560px){ .leiste{gap:6px; padding:8px} .trenner{display:none} }
+
+.recht{position:fixed;left:16px;bottom:12px;z-index:1;font-size:12px;font-weight:600;color:var(--grau);text-decoration:none;padding:10px 4px}
+.recht:hover,.recht:focus-visible{text-decoration:underline}
+body.laeuft .recht,body.pause .recht,body.aus .recht{display:none}
+@media (max-width:720px){.recht{left:0;right:0;bottom:auto;top:6px;text-align:center}}
 </style>
 <script type="application/ld+json">
 {
@@ -232,6 +237,7 @@ body.ruhe .leiste{opacity:0; transform:translateY(16px); pointer-events:none}
   Zeit wählen · <kbd>Leertaste</kbd> Start/Pause · <kbd>F</kbd> Vollbild · <kbd>D</kbd> dunkel · <kbd>M</kbd> Ton · <kbd>A</kbd> Auftrag · <kbd>E</kbd> eigene Zeit
 </p>
 <p class="sr-only" id="ansage" aria-live="assertive"></p>
+<a class="recht" href="https://florianloyns.com/Impressum/">Impressum &amp; Datenschutz</a>
 
 <div class="balken" aria-hidden="true"><i id="balken"></i></div>
 
